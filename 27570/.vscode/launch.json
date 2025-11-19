@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Q1 Main",
+      "request": "launch",
+      "mainClass": "qn1.Main"
+    },
+    {
+      "type": "java",
+      "name": "Run Q2 Main",
+      "request": "launch",
+      "mainClass": "qn2.Main"
+    },
+    {
+      "type": "java",
+      "name": "Run Q3 Main",
+      "request": "launch",
+      "mainClass": "qn3.Main"
+    },
+    {
+      "type": "java",
+      "name": "Run Q4 Main",
+      "request": "launch",
+      "mainClass": "qn4.Main"
+    },
+    {
+      "type": "java",
+      "name": "Run Q5 Main",
+      "request": "launch",
+      "mainClass": "qn5.Main"
+    },
+    {
+      "type": "java",
+      "name": "Run Q6 Main",
+      "request": "launch",
+      "mainClass": "qn6.Main"
+    }
+  ]
+}
